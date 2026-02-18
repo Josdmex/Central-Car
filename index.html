@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Central Car | Centro Automotivo</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+        <div class="logo">
+            <a href="index.html" class="logo-text">
+                <span class="cor-destaque">Central</span> Car
+            </a>
+        </div>
+
+        <nav class="desktop-nav">
+            <ul>
+                <li><a href="servicos.html">Serviços</a></li>
+                <li><a href="#sobre">A Oficina</a></li>
+                <li><a href="#contato">Localização</a></li>
+            </ul>
+        </nav>
+
+        <div class="hamburger-icon" id="hamburgerBtn" onclick="toggleMenu()">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+
+        <div class="mobile-menu-overlay" id="mobileMenu">
+            <div class="mobile-logo-area">
+                <a href="#" class="logo-text mobile-logo">
+                    <span class="cor-destaque">Central</span> Car
+                </a>
+            </div>
+
+            <div class="mobile-links">
+                <a href="servicos.html">SERVIÇOS</a> 
+                <a href="#sobre" onclick="toggleMenu()">A OFICINA</a>
+                <a href="#contato" onclick="toggleMenu()">LOCALIZAÇÃO</a>
+                <a href="https://wa.me/5566997265814" target="_blank" class="destaque">ORÇAMENTO</a>
+            </div>
+
+            <div class="mobile-footer">
+                <a href="#" class="icon-social"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="icon-social"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://wa.me/5566997265814" class="icon-social"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        
+        <div class="slider-wrapper">
+            <div class="slider-track">
+                
+                <div class="slide">
+                    <video autoplay muted loop playsinline>
+                        <source src="video1.mp4" type="video/mp4">
+                    </video>
+                </div>
+
+                <div class="slide">
+                    <video autoplay muted loop playsinline>
+                        <source src="video2.mp4" type="video/mp4">
+                    </video>
+                </div>
+
+                <div class="slide">
+                    <video autoplay muted loop playsinline>
+                        <source src="video3.mp4" type="video/mp4">
+                    </video>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="overlay"></div>
+
+        <div class="hero-content">
+            <h2>Centro Automotivo Especializado</h2>
+            <h1>
+                Cuidamos da sua <br> <span class="digitar-texto"></span><span class="cursor">&nbsp;</span>
+            </h1>
+            <a href="https://wa.me/5566997265814" class="btn-zap" target="_blank">
+                <i class="fab fa-whatsapp" style="margin-right: 10px; font-size: 1.2rem;"></i>
+                Agendar Revisão
+            </a>
+            
+            <div class="slider-dots">
+                <div class="dot active" onclick="irParaSlide(0)"></div>
+                <div class="dot" onclick="irParaSlide(1)"></div>
+                <div class="dot" onclick="irParaSlide(2)"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre" class="about-section">
+        <div class="about-container">
+            <div class="about-text">
+                <h3>Qualidade e Confiança</h3>
+                <h2>Tecnologia de ponta para <span class="destaque-azul">manutenção de nacionais e importados.</span></h2>
+                <div class="linha-azul"></div>
+                <p>A Central Car traz um novo conceito em reparação automotiva. Não somos apenas trocadores de peças: utilizamos diagnóstico via scanner e ferramentas de precisão para garantir que seu carro saia novo de novo.</p>
+                
+                <a href="#contato" class="btn-outline">Conheça Nossa Estrutura</a>
+            </div>
+            <div class="about-image">
+                <img src="https://images.pexels.com/photos/4489749/pexels-photo-4489749.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Mecânico trabalhando em carro">
+            </div>
+        </div>
+    </section>
+
+    <section class="services-section">
+        <div class="section-title">
+            <h2>Nossos Serviços</h2>
+            <p>Soluções completas para manter seu veículo 100%.</p>
+        </div>
+
+        <div class="services-grid">
+            <div class="service-card">
+                <i class="fas fa-car-side"></i>
+                <h3>Motor e Revisão</h3>
+                <p>Troca de óleo, filtros, correias e retífica completa de motores.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-cogs"></i>
+                <h3>Freios e ABS</h3>
+                <p>Manutenção de pastilhas, discos e fluidos com segurança total.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-oil-can"></i>
+                <h3>Suspensão</h3>
+                <p>Amortecedores, buchas e alinhamento 3D para o conforto ideal.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-bolt"></i>
+                <h3>Elétrica e Injeção</h3>
+                <p>Diagnóstico computadorizado (Scanner) para identificar falhas.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contato">
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3><span class="cor-destaque">Central</span> Car</h3>
+                <p>Sua parceira de confiança. Transparência e preço justo para seu veículo.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Contato</h3>
+                <p><i class="fas fa-phone"></i> (66) 99726-5814</p>
+                <p><i class="fas fa-map-marker-alt"></i> Rua dos Eucaliptos, 1200 - Sinop, MT</p>
+                <p><i class="fas fa-envelope"></i> contato@centralcar.com.br</p>
+            </div>
+            <div class="footer-col">
+                <h3>Horário</h3>
+                <p>Seg - Sex: 07:30 - 18:00</p>
+                <p>Sábado: 07:30 - 12:00</p>
+                <p class="plantao">Agende pelo Zap</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Central Car. <strong>Todos os direitos reservados</strong>.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
